@@ -1,0 +1,13 @@
+/* Tambahan khusus halaman Ingredients (melengkapi dashboard.css) */
+.mm-filter { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.mm-filter input, .mm-filter select { padding: 8px 12px; font-size: 13px; background: #fff; border: 1px solid #d8d4cf; border-radius: 8px; }
+.mm-filter input { flex: 1; min-width: 180px; max-width: 320px; }
+.mm-filter select { padding-right: 34px; }
+.mm-badge { display: inline-block; padding: 3px 12px; border-radius: 999px; background: #fff0dc; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.mm-badge.kosong { background: var(--mm-gray); color: var(--mm-muted); }
+.mm-alert-gagal { background: #fff1f0; color: #a82a2a; }
+.mm-nihil { margin: 0; padding: 24px; text-align: center; font-size: 14px; color: var(--mm-muted); border-top: 1px solid var(--mm-line); }
+.mm-nihil a { text-decoration: underline; }
+.mm-field select { width: 100%; padding: 9px 12px; font-size: 16px; background-color: #d9d9d9; border: 1px solid transparent; border-radius: 8px; }
+.mm-field select:focus { background-color: #fff; border-color: var(--mm-orange); outline: none; box-shadow: none; }
+.mm-stats + .mm-filter, .mm-stats + .mm-blank { margin-top: 0; }

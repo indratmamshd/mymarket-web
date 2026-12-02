@@ -1,0 +1,16 @@
+/* Tambahan khusus Expenses (melengkapi dashboard.css dan recipes.css) */
+.mm-nav-modul { display: flex; flex-wrap: wrap; gap: 10px; margin: -12px 0 20px; }
+.mm-btn-mati { background: var(--mm-gray); color: var(--mm-muted); cursor: not-allowed; }
+.mm-btn-mati:hover { opacity: 1; }
+.mm-stats > .mm-hpp { background: #fff0dc; }
+.mm-info { padding: 10px 16px; margin: -8px 0 20px; background: #fff6e0; border-radius: 8px; font-size: 13px; }
+.mm-info a { font-weight: 700; text-decoration: underline; }
+.mm-preset { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 14px; font-size: 12px; color: var(--mm-muted); }
+.mm-preset button { padding: 4px 12px; font-size: 12px; background: #fff0dc; border: 1px solid #ffd9a8; border-radius: 999px; cursor: pointer; }
+.mm-preset button:hover { background: #ffe3bd; }
+.mm-petunjuk { margin: 10px 0 0; font-size: 12px; color: var(--mm-muted); }
+.mm-tipe { display: inline-block; padding: 3px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.mm-tipe.labor { background: #e6f0fa; color: #1f5c99; }
+.mm-tipe.operational { background: #fff0dc; color: #8a5200; }
+.mm-field select { width: 100%; padding: 9px 12px; font-size: 16px; background-color: #d9d9d9; border: 1px solid transparent; border-radius: 8px; }
+.mm-field select:focus { background-color: #fff; border-color: var(--mm-orange); outline: none; box-shadow: none; }
